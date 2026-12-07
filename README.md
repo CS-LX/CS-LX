@@ -1,7 +1,13 @@
 <div align="center">
 
-<!-- 打字机动画标题 -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=false&width=600&height=180&lines=%E9%92%85%E7%A6%BB-LX;Game+Developer+%7C+Modder;Learning+C%2B%2B%2B%2B;Welcome+to+my+GitHub!" alt="Typing SVG" />
+<!-- PROFILE-HEADER:START -->
+<div><img src="./profile/header/welcome-1.webp" width="100%" align="top" alt="钅离-LX · Game Developer | Modder · Welcome to my GitHub!"></div>
+<div><img src="./profile/header/recruit-1.webp" width="25%" align="top" alt=""><a href="mailto:1659404657@qq.com" title="公开招募 · 联系我"><img src="./profile/header/recruit-2.webp" width="20%" align="top" alt="公开招募 · 联系我"></a><img src="./profile/header/recruit-3.webp" width="55%" align="top" alt=""></div>
+<div><img src="./profile/header/operators-1.webp" width="20%" align="top" alt=""><a href="https://github.com/CS-LX?tab=repositories" title="干员寻访 · 仓库作品"><img src="./profile/header/operators-2.webp" width="25%" align="top" alt="干员寻访 · 仓库作品"></a><img src="./profile/header/operators-3.webp" width="55%" align="top" alt=""></div>
+<div><img src="./profile/header/missions-1.webp" width="25%" align="top" alt=""><a href="https://github.com/search?q=owner%3ACS-LX+is%3Aissue+is%3Aopen&amp;type=issues" title="任务 · 公开 Issues"><img src="./profile/header/missions-2.webp" width="35%" align="top" alt="任务 · 公开 Issues"></a><img src="./profile/header/missions-3.webp" width="40%" align="top" alt=""></div>
+<!-- PROFILE-HEADER:END -->
+
+<br/>
 
 <!-- 个人简介徽章 -->
 [![Profile Views](https://komarev.com/ghpvc/?username=CS-LX&color=58a6ff&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/CS-LX)

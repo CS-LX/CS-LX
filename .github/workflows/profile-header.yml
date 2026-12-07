@@ -1,0 +1,43 @@
+name: Verify Profile Header
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - "profile/header/**"
+      - ".github/data/header.json"
+      - ".github/scripts/game-library/header.mjs"
+      - ".github/scripts/game-library/package*.json"
+      - ".github/workflows/profile-header.yml"
+  pull_request:
+    paths:
+      - "README.md"
+      - "profile/header/**"
+      - ".github/data/header.json"
+      - ".github/scripts/game-library/header.mjs"
+      - ".github/scripts/game-library/package*.json"
+      - ".github/workflows/profile-header.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: .github/scripts/game-library/package-lock.json
+      - name: Install pinned image tooling
+        working-directory: .github/scripts/game-library
+        run: npm ci
+      - name: Verify display tiles and actual GitHub link rendering
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERIFY_GITHUB_MARKDOWN: "1"
+        run: node .github/scripts/game-library/header.mjs --check

@@ -1,0 +1,20 @@
+{
+  "width": 1180,
+  "height": 820,
+  "alt": "钅离-LX · Game Developer | Modder · Welcome to my GitHub!",
+  "rows": [
+    { "name": "welcome", "height": 400, "widths": [100] },
+    {
+      "name": "recruit", "height": 180, "widths": [25, 20, 55],
+      "href": "mailto:1659404657@qq.com", "label": "公开招募 · 联系我"
+    },
+    {
+      "name": "operators", "height": 115, "widths": [20, 25, 55],
+      "href": "https://github.com/CS-LX?tab=repositories", "label": "干员寻访 · 仓库作品"
+    },
+    {
+      "name": "missions", "height": 125, "widths": [25, 35, 40],
+      "href": "https://github.com/search?q=owner%3ACS-LX+is%3Aissue+is%3Aopen&type=issues", "label": "任务 · 公开 Issues"
+    }
+  ]
+}
