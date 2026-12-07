@@ -1,0 +1,68 @@
+name: Update Profile Social Strip
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/social.yml"
+      - ".github/scripts/generate-social.mjs"
+      - ".github/scripts/social.test.mjs"
+      - ".github/data/social-*.json"
+      - ".github/data/social-icons/**"
+  pull_request:
+    paths:
+      - ".github/workflows/social.yml"
+      - ".github/scripts/generate-social.mjs"
+      - ".github/scripts/social.test.mjs"
+      - ".github/data/social-*.json"
+      - ".github/data/social-icons/**"
+      - "profile/social/**"
+      - "README.md"
+
+concurrency:
+  group: profile-readme-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 22
+      - name: Refresh social data and render stickers
+        if: github.event_name != 'pull_request'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/scripts/generate-social.mjs
+      - name: Verify repeatable SVG generation
+        run: node .github/scripts/generate-social.mjs --check
+      - name: Verify retained information, source failures and GitHub rendering
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          VERIFY_GITHUB_MARKDOWN: "1"
+        run: node --test .github/scripts/social.test.mjs
+      - name: Publish social strip
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md profile/social .github/data/social-snapshot.json
+          if git diff --staged --quiet; then
+            echo "Social strip is up to date"
+          else
+            git commit -m "chore: refresh profile social strip"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi

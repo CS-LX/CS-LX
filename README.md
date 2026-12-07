@@ -7,22 +7,12 @@
 <div><img src="./profile/header/missions-1.webp" width="25%" align="top" alt=""><a href="https://github.com/search?q=owner%3ACS-LX+is%3Aissue+is%3Aopen&amp;type=issues" title="任务 · 公开 Issues"><img src="./profile/header/missions-2.webp" width="35%" align="top" alt="任务 · 公开 Issues"></a><img src="./profile/header/missions-3.webp" width="40%" align="top" alt=""></div>
 <!-- PROFILE-HEADER:END -->
 
-<br/>
-
-<!-- 个人简介徽章 -->
-[![Profile Views](https://komarev.com/ghpvc/?username=CS-LX&color=58a6ff&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/CS-LX)
-[![GitHub User](https://img.shields.io/badge/CS--LX-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CS-LX)
-[![Company](https://img.shields.io/badge/天津科技大学-0052CC?style=for-the-badge&logo=google-scholar&logoColor=white)](https://github.com/CS-LX)
-[![Repos](https://img.shields.io/badge/dynamic/json?style=for-the-badge&label=Public+Repos&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2FCS-LX&color=21262d&labelColor=30363d)](https://github.com/CS-LX?tab=repositories)
-
-<br/>
-
-<!-- 社交链接 -->
-[![Bilibili](https://img.shields.io/badge/dynamic/json?style=for-the-badge&label=Bilibili+Fans&labelColor=FE7398&color=282c34&query=$.data.follower&url=https://api.bilibili.com/x/relation/stat?vmid=312642275&longCache=true&logo=bilibili&logoColor=white)](https://space.bilibili.com/312642275)
-[![GitHub Followers](https://img.shields.io/github/followers/CS-LX?style=for-the-badge&logo=github&label=GitHub%20Followers&color=353940&labelColor=282c34)](https://github.com/CS-LX)
-[![QQ](https://img.shields.io/static/v1?style=for-the-badge&label=QQ&message=1659404657&color=353940&labelColor=1793D1&logo=maildotru)](mailto:1659404657@qq.com)
-[![Steam](https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/profiles/76561199222124610/)
-[![TapTap](https://img.shields.io/badge/TapTap-24DBB6?style=for-the-badge&logo=taptap&logoColor=black)](https://www.taptap.cn/user/570079718)
+<!-- PROFILE-SOCIAL:START -->
+<div><img src="./profile/social/bridge.svg" width="100%" align="top" alt=""></div>
+<div><a href="https://github.com/CS-LX"><img src="./profile/social/views.svg" width="180" height="70" align="middle" alt="Profile Views: 835"></a> <a href="https://github.com/CS-LX"><img src="./profile/social/github.svg" width="138" height="70" align="middle" alt="CS-LX"></a> <a href="https://github.com/CS-LX"><img src="./profile/social/school.svg" width="186" height="70" align="middle" alt="天津科技大学"></a> <a href="https://github.com/CS-LX?tab=repositories"><img src="./profile/social/repos.svg" width="148" height="70" align="middle" alt="Public Repos: 84"></a></div>
+<div><a href="https://space.bilibili.com/312642275"><img src="./profile/social/bilibili.svg" width="164" height="70" align="middle" alt="Bilibili Fans: 18,293"></a> <a href="https://github.com/CS-LX"><img src="./profile/social/followers.svg" width="170" height="70" align="middle" alt="GitHub Followers: 59"></a> <a href="mailto:1659404657@qq.com"><img src="./profile/social/qq.svg" width="184" height="70" align="middle" alt="QQ: 1659404657"></a> <a href="https://steamcommunity.com/profiles/76561199222124610/"><img src="./profile/social/steam.svg" width="128" height="70" align="middle" alt="STEAM"></a> <a href="https://www.taptap.cn/user/570079718"><img src="./profile/social/taptap.svg" width="128" height="70" align="middle" alt="TapTap"></a></div>
+<img src="https://komarev.com/ghpvc/?username=CS-LX&amp;style=pixel" width="1" height="1" alt="">
+<!-- PROFILE-SOCIAL:END -->
 
 </div>
 

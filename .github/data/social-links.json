@@ -1,0 +1,11 @@
+[
+  { "id": "views", "label": "Profile Views", "metric": "views", "href": "https://github.com/CS-LX", "icon": "eye-line", "color": "cyan", "width": 180 },
+  { "id": "github", "value": "CS-LX", "href": "https://github.com/CS-LX", "icon": "github-fill", "color": "blue", "width": 138 },
+  { "id": "school", "value": "天津科技大学", "href": "https://github.com/CS-LX", "icon": "graduation-cap", "color": "yellow", "width": 186 },
+  { "id": "repos", "label": "Public Repos", "metric": "repos", "href": "https://github.com/CS-LX?tab=repositories", "icon": "git-repository-line", "color": "blue", "width": 148 },
+  { "id": "bilibili", "label": "Bilibili Fans", "metric": "bilibili", "href": "https://space.bilibili.com/312642275", "icon": "bilibili-fill", "color": "cyan", "width": 164 },
+  { "id": "followers", "label": "GitHub Followers", "metric": "followers", "href": "https://github.com/CS-LX", "icon": "user-follow-line", "color": "blue", "width": 170 },
+  { "id": "qq", "label": "QQ", "value": "1659404657", "href": "mailto:1659404657@qq.com", "icon": "qq-fill", "color": "yellow", "width": 184 },
+  { "id": "steam", "value": "STEAM", "href": "https://steamcommunity.com/profiles/76561199222124610/", "icon": "steam-fill", "color": "blue", "width": 128 },
+  { "id": "taptap", "value": "TapTap", "href": "https://www.taptap.cn/user/570079718", "icon": "gamepad", "color": "cyan", "width": 128 }
+]

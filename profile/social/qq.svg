@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="184" height="70" viewBox="0 0 184 70" role="img" aria-label="QQ: 1659404657">
+<title>QQ: 1659404657</title>
+<defs><pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.35" fill="#ef8b26"/></pattern><clipPath id="cut"><path d="M14 8 L162 5 L176 17 L171 55 L24 61 L7 48 Z"/></clipPath></defs>
+<path d="M14 8 L162 5 L176 17 L171 55 L24 61 L7 48 Z" fill="#4833ff" transform="translate(3 4)"/>
+<path d="M14 8 L162 5 L176 17 L171 55 L24 61 L7 48 Z" fill="#ffe437" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+<g clip-path="url(#cut)"><path d="M138 4 H184 V70 H94Z" fill="url(#dots)" opacity=".25"/><path d="M174 38 L152 61 H167 L184 45Z" fill="#00e9ee"/></g>
+<g transform="translate(18 21) scale(1.08)" fill="#21156b"><path d="M19.9139 14.529C19.7336 13.955 19.4877 13.2856 19.2385 12.643L18.3288 10.3969C18.3295 10.371 18.3408 9.92858 18.3408 9.70053C18.3408 5.8599 16.5082 2.00037 12.0009 2C7.49403 2.00037 5.66113 5.8599 5.66113 9.70053C5.66113 9.92858 5.67237 10.371 5.67312 10.3969L4.76379 12.643C4.51453 13.2856 4.26827 13.955 4.08798 14.529C3.2285 17.2657 3.507 18.3982 3.71915 18.4238C4.17419 18.4779 5.49021 16.3635 5.49021 16.3635C5.49021 17.5879 6.12741 19.1858 7.5064 20.3398C6.99064 20.4971 6.35868 20.7388 5.95237 21.0355C5.58729 21.3025 5.63302 21.5743 5.69861 21.6841C5.9876 22.1661 10.6542 21.9918 12.0017 21.8417C13.3488 21.9918 18.0158 22.1661 18.3044 21.6841C18.3704 21.5743 18.4157 21.3025 18.0507 21.0355C17.6443 20.7388 17.012 20.4971 16.4959 20.3395C17.8745 19.1858 18.5117 17.5879 18.5117 16.3635C18.5117 16.3635 19.8281 18.4779 20.2831 18.4238C20.4949 18.3982 20.7734 17.2657 19.9139 14.529Z"/></g>
+<g fill="#21156b" font-family="Segoe UI, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-weight="750">
+<text x="51" y="26" font-size="12">QQ</text>
+<text x="51" y="50" font-size="19" font-family="Consolas, monospace">1659404657</text></g>
+</svg>

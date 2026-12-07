@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="34" viewBox="0 0 1180 34" aria-hidden="true">
+<defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2.2" fill="#00e9ee"/></pattern><linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".3" stop-color="white"/><stop offset=".7" stop-color="white"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient><mask id="taper"><rect width="1180" height="34" fill="url(#fade)"/></mask></defs>
+<g mask="url(#taper)"><path d="M0 2 H1180 V10 L0 34Z" fill="url(#dots)" opacity=".6"/><path d="M36 12 L192 2 H304 L162 15Z" fill="#4833ff"/><path d="M912 3 L1070 6 L1006 15 L858 11Z" fill="#00e9ee"/><path d="M1064 4 L1110 4 L1087 17Z" fill="#ffe437"/></g>
+</svg>

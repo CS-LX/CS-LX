@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="70" viewBox="0 0 170 70" role="img" aria-label="GitHub Followers: 59">
+<title>GitHub Followers: 59</title>
+<defs><pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.35" fill="#00ebee"/></pattern><clipPath id="cut"><path d="M14 8 L148 5 L162 17 L157 55 L24 61 L7 48 Z"/></clipPath></defs>
+<path d="M14 8 L148 5 L162 17 L157 55 L24 61 L7 48 Z" fill="#241281" transform="translate(3 4)"/>
+<path d="M14 8 L148 5 L162 17 L157 55 L24 61 L7 48 Z" fill="#4833ff" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+<g clip-path="url(#cut)"><path d="M124 4 H170 V70 H80Z" fill="url(#dots)" opacity=".25"/><path d="M160 38 L138 61 H153 L170 45Z" fill="#00eff0"/></g>
+<g transform="translate(18 21) scale(1.08)" fill="#ffffff"><path d="M14 14.252V16.3414C13.3744 16.1203 12.7013 16 12 16C8.68629 16 6 18.6863 6 22H4C4 17.5817 7.58172 14 12 14C12.6906 14 13.3608 14.0875 14 14.252ZM12 13C8.685 13 6 10.315 6 7C6 3.685 8.685 1 12 1C15.315 1 18 3.685 18 7C18 10.315 15.315 13 12 13ZM12 11C14.21 11 16 9.21 16 7C16 4.79 14.21 3 12 3C9.79 3 8 4.79 8 7C8 9.21 9.79 11 12 11ZM17.7929 19.9142L21.3284 16.3787L22.7426 17.7929L17.7929 22.7426L14.2574 19.2071L15.6716 17.7929L17.7929 19.9142Z"/></g>
+<g fill="#ffffff" font-family="Segoe UI, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-weight="750">
+<text x="51" y="26" font-size="12">GitHub Followers</text>
+<text x="51" y="50" font-size="23">59</text></g>
+</svg>

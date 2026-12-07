@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="70" viewBox="0 0 128 70" role="img" aria-label="TapTap">
+<title>TapTap</title>
+<defs><pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.35" fill="#3f35ff"/></pattern><clipPath id="cut"><path d="M14 8 L106 5 L120 17 L115 55 L24 61 L7 48 Z"/></clipPath></defs>
+<path d="M14 8 L106 5 L120 17 L115 55 L24 61 L7 48 Z" fill="#4833ff" transform="translate(3 4)"/>
+<path d="M14 8 L106 5 L120 17 L115 55 L24 61 L7 48 Z" fill="#00eeed" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+<g clip-path="url(#cut)"><path d="M82 4 H128 V70 H38Z" fill="url(#dots)" opacity=".25"/><path d="M118 38 L96 61 H111 L128 45Z" fill="#ffdf27"/></g>
+<g transform="translate(18 22) scale(1.08)" fill="#21156b"><path d="M17 4C20.3137 4 23 6.68629 23 10V14C23 17.3137 20.3137 20 17 20H7C3.68629 20 1 17.3137 1 14V10C1 6.68629 3.68629 4 7 4H17ZM17 6H7C4.8578 6 3.10892 7.68397 3.0049 9.80036L3 10V14C3 16.1422 4.68397 17.8911 6.80036 17.9951L7 18H17C19.1422 18 20.8911 16.316 20.9951 14.1996L21 14V10C21 7.8578 19.316 6.10892 17.1996 6.0049L17 6ZM10 9V11H12V13H9.999L10 15H8L7.999 13H6V11H8V9H10ZM18 13V15H16V13H18ZM16 9V11H14V9H16Z"/></g>
+<g fill="#21156b" font-family="Segoe UI, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" font-weight="750">
+
+<text x="51" y="42" font-size="17">TapTap</text></g>
+</svg>

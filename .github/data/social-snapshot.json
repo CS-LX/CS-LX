@@ -1,0 +1,22 @@
+{
+  "views": {
+    "value": 835,
+    "observedAt": "2026-12-07T17:52:03.7442606Z",
+    "source": "https://camo.githubusercontent.com/18e73c34c05b7be71ed4eb395b9c6221cc1eda89f64fc7f0ff601fb9b35a6cad/68747470733a2f2f6b6f6d617265762e636f6d2f67687076632f3f757365726e616d653d43532d4c5826636f6c6f723d353861366666267374796c653d666f722d7468652d6261646765266c6162656c3d50524f46494c452b5649455753"
+  },
+  "repos": {
+    "value": 84,
+    "observedAt": "2026-12-07T17:52:03.7442606Z",
+    "source": "https://api.github.com/users/CS-LX"
+  },
+  "followers": {
+    "value": 59,
+    "observedAt": "2026-12-07T17:52:03.7442606Z",
+    "source": "https://api.github.com/users/CS-LX"
+  },
+  "bilibili": {
+    "value": 18293,
+    "observedAt": "2026-12-07T17:52:03.7442606Z",
+    "source": "https://api.bilibili.com/x/relation/stat?vmid=312642275"
+  }
+}
