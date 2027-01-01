@@ -6,28 +6,28 @@
     <line x1="16" y1="46.5" x2="984" y2="46.5" stroke="#21262d"/>
   <text x="30" y="73" fill="#c9d1d9" font-family="Segoe UI, Noto Sans, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">C#</text>
       <rect x="260" y="62" width="620" height="9" rx="4.5" fill="#161b22"/>
-      <rect x="260" y="62" width="247.6" height="9" rx="4.5" fill="#1f6feb"/>
-      <text x="950" y="73" fill="#8b949e" font-family="Segoe UI, Noto Sans, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="end">39.9%</text>
+      <rect x="260" y="62" width="248.5" height="9" rx="4.5" fill="#1f6feb"/>
+      <text x="950" y="73" fill="#8b949e" font-family="Segoe UI, Noto Sans, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="end">40.1%</text>
 <text x="30" y="92" fill="#c9d1d9" font-family="Segoe UI, Noto Sans, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">Lua</text>
       <rect x="260" y="81" width="620" height="9" rx="4.5" fill="#161b22"/>
-      <rect x="260" y="81" width="156.2" height="9" rx="4.5" fill="#1f6feb"/>
-      <text x="950" y="92" fill="#8b949e" font-family="Segoe UI, Noto Sans, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="end">25.2%</text>
+      <rect x="260" y="81" width="155.9" height="9" rx="4.5" fill="#1f6feb"/>
+      <text x="950" y="92" fill="#8b949e" font-family="Segoe UI, Noto Sans, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="end">25.1%</text>
 <text x="30" y="111" fill="#c9d1d9" font-family="Segoe UI, Noto Sans, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">C++</text>
       <rect x="260" y="100" width="620" height="9" rx="4.5" fill="#161b22"/>
-      <rect x="260" y="100" width="89.3" height="9" rx="4.5" fill="#1f6feb"/>
+      <rect x="260" y="100" width="89.1" height="9" rx="4.5" fill="#1f6feb"/>
       <text x="950" y="111" fill="#8b949e" font-family="Segoe UI, Noto Sans, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="end">14.4%</text>
 <text x="30" y="130" fill="#c9d1d9" font-family="Segoe UI, Noto Sans, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">Python</text>
       <rect x="260" y="119" width="620" height="9" rx="4.5" fill="#161b22"/>
-      <rect x="260" y="119" width="50.0" height="9" rx="4.5" fill="#1f6feb"/>
-      <text x="950" y="130" fill="#8b949e" font-family="Segoe UI, Noto Sans, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="end">8.1%</text>
+      <rect x="260" y="119" width="49.9" height="9" rx="4.5" fill="#1f6feb"/>
+      <text x="950" y="130" fill="#8b949e" font-family="Segoe UI, Noto Sans, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="end">8.0%</text>
 <text x="30" y="149" fill="#c9d1d9" font-family="Segoe UI, Noto Sans, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">JavaScript</text>
       <rect x="260" y="138" width="620" height="9" rx="4.5" fill="#161b22"/>
       <rect x="260" y="138" width="22.8" height="9" rx="4.5" fill="#1f6feb"/>
       <text x="950" y="149" fill="#8b949e" font-family="Segoe UI, Noto Sans, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="end">3.7%</text>
 <text x="30" y="168" fill="#c9d1d9" font-family="Segoe UI, Noto Sans, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">C</text>
       <rect x="260" y="157" width="620" height="9" rx="4.5" fill="#161b22"/>
-      <rect x="260" y="157" width="20.8" height="9" rx="4.5" fill="#1f6feb"/>
-      <text x="950" y="168" fill="#8b949e" font-family="Segoe UI, Noto Sans, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="end">3.4%</text>
+      <rect x="260" y="157" width="20.7" height="9" rx="4.5" fill="#1f6feb"/>
+      <text x="950" y="168" fill="#8b949e" font-family="Segoe UI, Noto Sans, Arial, sans-serif" font-size="13" font-weight="400" text-anchor="end">3.3%</text>
 <text x="30" y="187" fill="#c9d1d9" font-family="Segoe UI, Noto Sans, Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start">Java</text>
       <rect x="260" y="176" width="620" height="9" rx="4.5" fill="#161b22"/>
       <rect x="260" y="176" width="13.8" height="9" rx="4.5" fill="#1f6feb"/>
